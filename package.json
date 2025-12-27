@@ -1,0 +1,7 @@
+{
+  "name": "ecs-demo-app",
+  "private": true,
+  "scripts": {
+    "start": "node apps/app/index.js"
+  }
+}
